@@ -1,0 +1,63 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:1:1-26:12
+INJECTED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:1:1-26:12
+INJECTED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:1:1-26:12
+	package
+		ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:2:5-44
+		INJECTED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:1:11-69
+queries
+ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:4:5-24:15
+intent#action:name:android.intent.action.VIEW+data:scheme:upi
+ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:6:9-9:18
+action#android.intent.action.VIEW
+ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:7:13-65
+	android:name
+		ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:7:21-62
+data
+ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:8:13-42
+	android:scheme
+		ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:8:19-39
+intent#action:name:android.intent.action.CHOOSER+data:scheme:upi
+ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:12:9-15:18
+action#android.intent.action.CHOOSER
+ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:13:13-68
+	android:name
+		ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:13:21-65
+package#in.org.npci.upiapp
+ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:19:9-54
+	android:name
+		ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:19:18-51
+package#com.google.android.apps.nbu.paisa.user
+ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:20:9-74
+	android:name
+		ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:20:18-71
+package#com.phonepe.app
+ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:21:9-51
+	android:name
+		ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:21:18-48
+package#net.one97.paytm
+ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:22:9-51
+	android:name
+		ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:22:18-48
+package#com.dreamplug.androidapp
+ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:23:9-60
+	android:name
+		ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml:23:18-57
+uses-sdk
+INJECTED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml
+INJECTED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml
+INJECTED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml
+INJECTED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml
+		ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml
+		ADDED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\sanju\AppData\Local\Pub\Cache\git\payment_flow-a2b5c0b72851d7ce2eb3263614c6ebd7c9af72ca\android\src\main\AndroidManifest.xml

@@ -1,0 +1,33 @@
+before_script:
+ - echo "Runner started"
+
+
+stages:
+ - code-analysis
+
+#  - prodBuild
+#  - prodDeploy
+sonarqube-check:
+  stage: code-analysis
+  script: 
+    - whoami
+    - sudo su 
+    # - which flutter dart
+    # sonar-scanner
+    # sonar-project.properties
+    -  /home/ubuntu/sonarqube/bin/sonar-scanner -Dsonar.projectKey=$SONAR_TOKEN -Dsonar.sources=. -Dsonar.host.url=$SONAR_HOST_URL -Dsonar.login=$SONAR_TOKEN -Dsonar.projectName=$CI_PROJECT_NAME -Dsonar.qualitygate.wait=true -Dsonar.branch.name=$CI_COMMIT_REF_NAME -X
+  # after_script:
+  #   - sudo  rm -rf .scannerwork
+  allow_failure: false
+  only:
+    - mf_sonarqube_v1
+  tags:
+
+    # - flutter-runner-ssh
+     - appreciate-flutter-runner
+
+
+
+
+
+

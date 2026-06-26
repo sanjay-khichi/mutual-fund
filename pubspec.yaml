@@ -1,0 +1,246 @@
+name: mf_flutter
+description: A new Flutter project.
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+#
+# This version is used _only_ for the Runner app, which is used if you just do
+# a `flutter run` or a `flutter make-host-app-editable`. It has no impact
+# on any other native host app that you embed your Flutter project into.
+version: 1.0.0+5
+
+environment:
+  sdk: '>=3.0.2 <4.0.0'
+
+dependencies:
+  image_picker: ^1.0.4
+  crop_image: ^1.0.11
+  permission_handler: ^11.0.0
+  camera: ^0.10.5+5
+  dotted_border: ^2.1.0
+  signature: ^5.4.0
+  rxdart: ^0.27.7
+  intl:
+  provider: ^6.1.1
+  webview_flutter:
+  webview_flutter_android:
+  webview_flutter_wkwebview:
+  image:
+  http_parser:
+  flutter_xlider: ^3.5.0
+  #after_layout: ^1.2.0
+  assets_gen: ^1.5.0
+  #cupertino_icons: ^1.0.2
+  dio: ^5.1.2
+  flutter:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_localizations:
+    sdk: flutter
+  flutter_svg: ^2.0.7
+  #fluttertoast: ^8.2.1
+  #get_storage: ^2.1.1
+  #http: ^1.1.0
+  #intl: any
+  percent_indicator: ^4.2.3
+  #permission_handler: ^11.0.0
+  #provider: ^6.0.2
+  responsive_framework: ^1.4.0
+  shared_preferences: ^2.2.0
+  #webview_flutter: ^4.4.1
+  #webview_flutter_wkwebview: ^3.9.2
+  expandable_text: ^2.3.0
+  #syncfusion_flutter_charts: ^24.1.41
+  syncfusion_flutter_gauges: ^24.1.41
+  table_calendar: ^3.0.9
+  #currency_text_input_formatter: ^2.1.10
+  jwt_decoder: ^2.0.1
+  pull_to_refresh: ^2.0.0
+  expandable_page_view: ^1.0.17
+  #carousel_slider: ^4.2.1
+  extended_sliver: ^2.1.3
+  #rxdart: ^0.27.7
+  pretty_dio_logger: ^1.3.1
+  fl_chart: ^0.65.0
+  #flutter_widget_from_html: ^0.14.6
+  flutter_widget_from_html: ^0.14.9
+  #dotted_border: ^2.1.0
+  #camera: ^0.10.5+5
+  #image_picker: ^1.0.4
+  #image_cropper: ^5.0.0
+  #signature: ^5.4.0
+  #path_provider: ^2.1.1
+  mocktail: ^1.0.1
+  flutter_screenutil: ^5.9.0
+  lottie: ^2.7.0
+  shimmer: ^3.0.0
+  connectivity_plus: ^5.0.2
+  another_flushbar: ^1.12.30
+  mixpanel_flutter:
+  scroll_loop_auto_scroll: ^0.0.5
+
+
+
+  payment_flow:
+     git:
+       url: https://mf_integration:glpat-MnXC9hu3Hzm5BRxukadB@git.pacewisdom.com/appreciate-flutter/payment_flow
+       ref: uat
+
+dev_dependencies:
+  flutter_lints: ^3.0.1
+  flutter_test:
+    sdk: flutter
+
+  integration_test:
+    sdk: flutter
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/Appreciate-logo.png"
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+
+  assets:
+    - packages/mf_flutter/icons/Appreciate-logo.png
+    #- packages/mf_flutter/icons/start_sip_flower.png
+    #- packages/mf_flutter/icons/doc_vertical_error.png
+    - packages/mf_flutter/icons/appericate_plain_logo.png
+    - packages/mf_flutter/icons/splash_logo.png
+    - packages/mf_flutter/icons/Search.png
+    - packages/mf_flutter/icons/back_icon.png
+    - packages/mf_flutter/icons/small_appreciate_logo.png
+    - packages/mf_flutter/icons/mutual_funds/clock.svg
+    - packages/mf_flutter/icons/mutual_funds/dropup_button.svg
+    - packages/mf_flutter/icons/mutual_funds/index_fund.svg
+    - packages/mf_flutter/icons/mutual_funds/upload_button.svg
+    - packages/mf_flutter/icons/mutual_funds/announcement_icon.png
+    - packages/mf_flutter/icons/mutual_funds/close.svg
+    - packages/mf_flutter/icons/mutual_funds/filter.svg
+    - packages/mf_flutter/icons/mutual_funds/like.svg
+    - packages/mf_flutter/icons/mutual_funds/appreciate_slider_icon.svg
+    - packages/mf_flutter/icons/mutual_funds/download_icon.svg
+    - packages/mf_flutter/icons/mutual_funds/forward_icon.svg
+    - packages/mf_flutter/icons/mutual_funds/like_fill.svg
+    - packages/mf_flutter/icons/mutual_funds/back_button.png
+    - packages/mf_flutter/icons/mutual_funds/dropdown_button.svg
+    - packages/mf_flutter/icons/mutual_funds/index_fund.png
+    - packages/mf_flutter/icons/mutual_funds/megnet.png
+    - packages/mf_flutter/icons/mutual_funds/news_icon.svg
+    - packages/mf_flutter/icons/error_state.png
+    - packages/mf_flutter/icons/one_time_submitted.png
+    - packages/mf_flutter/icons/one_time_succes.svg
+    - packages/mf_flutter/icons/search_big.png
+    - packages/mf_flutter/icons/mutual_funds/news_icon.svg
+    - packages/mf_flutter/icons/mutual_funds/reverse_announcement.png
+    - packages/mf_flutter/icons/mutual_funds/mf_search_item_place_holder.svg
+    - packages/mf_flutter/icons/sip/cancel_sip.png
+    - packages/mf_flutter/icons/sip/copy_icon.png
+    - packages/mf_flutter/icons/sip/sip_cancel_success.png
+    - packages/mf_flutter/icons/mf_info.svg
+    - packages/mf_flutter/icons/mf_forward.svg
+    - packages/mf_flutter/icons/mf_info_background.png
+    - packages/mf_flutter/icons/activate_mf/aadhar_back.png
+    - packages/mf_flutter/icons/activate_mf/aadhar_front.png
+    - packages/mf_flutter/icons/activate_mf/upload.svg
+    - packages/mf_flutter/icons/withdraw/arrow_lr.svg
+    - packages/mf_flutter/icons/withdraw/arrow_rl.svg
+    - packages/mf_flutter/icons/ckyc/selfie.png
+    - packages/mf_flutter/icons/ckyc/camera_bg.png
+    - packages/mf_flutter/icons/ckyc/flash.svg
+    - packages/mf_flutter/icons/ckyc/delete.svg
+    - packages/mf_flutter/icons/ckyc/sign.png
+    - packages/mf_flutter/icons/ckyc/redirecting_to_dl.png
+    - packages/mf_flutter/icons/mf_cross.svg
+    - packages/mf_flutter/icons/mf_info_background_red.png
+    - packages/mf_flutter/icons/sip/kyc_underprogress.png
+    - packages/mf_flutter/icons/mutual_funds/see_more.png
+    - packages/mf_flutter/icons/tick_icon.svg
+    - packages/mf_flutter/icons/ckyc/rotate.png
+    - packages/mf_flutter/icons/ckyc/delete.png
+    - packages/mf_flutter/icons/error_state_horizontal.png
+    - packages/mf_flutter/icons/coin_success.json
+    - packages/mf_flutter/icons/mutual_funds/add.svg
+    - packages/mf_flutter/icons/mutual_funds/info.png
+    - packages/mf_flutter/icons/mutual_funds/calendar.svg
+    - packages/mf_flutter/icons/mutual_funds/down_arrow.svg
+    - packages/mf_flutter/icons/mutual_funds/profile.svg
+    - packages/mf_flutter/icons/mutual_funds/announce.png
+    - packages/mf_flutter/icons/mutual_funds/calendar.svg
+    - packages/mf_flutter/icons/mutual_funds/down_arrow.svg
+    - packages/mf_flutter/icons/mutual_funds/profile.svg
+    - packages/mf_flutter/icons/mutual_funds/vector.svg
+    - packages/mf_flutter/icons/mutual_funds/add.svg
+    - packages/mf_flutter/icons/mutual_funds/info.png
+    - packages/mf_flutter/icons/mutual_funds/announce.png
+    - packages/mf_flutter/icons/mutual_funds/edit.svg
+    - packages/mf_flutter/icons/mutual_funds/yes_bank_logo.svg
+    - packages/mf_flutter/icons/mutual_funds/gpay.svg
+    - packages/mf_flutter/icons/mutual_funds/upi.png
+    - packages/mf_flutter/icons/mutual_funds/upi_icon.svg
+    - packages/mf_flutter/icons/mutual_funds/failed_payment.png
+    - packages/mf_flutter/icons/mutual_funds/instruction_img_one.png
+    - packages/mf_flutter/icons/mutual_funds/instruction_two.png
+    - packages/mf_flutter/icons/mutual_funds/copy.png
+    - packages/mf_flutter/icons/mutual_funds/up.png
+    - packages/mf_flutter/icons/mutual_funds/right_arrow.png
+    - packages/mf_flutter/icons/mutual_funds/down.png
+    - packages/mf_flutter/icons/coin_success.json
+    - packages/mf_flutter/icons/lottie/upi_lottie.json
+    - packages/mf_flutter/icons/lottie/loader_coin_appreciate.json
+    - packages/mf_flutter/icons/mutual_funds/arrow_down.png
+    - packages/mf_flutter/icons/mutual_funds/submit_issues_topright_bg.png
+    - packages/mf_flutter/icons/no_internet_connection.png
+    - packages/mf_flutter/icons/activate_mf/waiting.png
+    - packages/mf_flutter/icons/activate_mf/waiting.png
+    - packages/mf_flutter/icons/activate_mf/success.png
+    - packages/mf_flutter/icons/withdraw/instant_withdraw_info.png
+    - packages/mf_flutter/icons/withdraw/instant_withdraw.png
+    - packages/mf_flutter/icons/activate_mf/horiz_error.png
+#    - packages/mf_flutter/icons/left_down_arrow.png
+    - packages/mf_flutter/icons/left_down_arrow.svg
+    - packages/mf_flutter/icons/ic_info_background_new.png
+    - packages/mf_flutter/icons/ic_info_background_red_new.png
+    - packages/mf_flutter/icons/vertical_error.svg
+    - packages/mf_flutter/icons/left_up_arrow.svg
+    - packages/mf_flutter/icons/mutual_funds/ic_banner_star.png
+    - packages/mf_flutter/icons/failed.png
+    - packages/mf_flutter/icons/default_bank_logo.png
+    - packages/mf_flutter/icons/error.png
+    - packages/mf_flutter/icons/one_time_add.png
+    - packages/mf_flutter/icons/one_time_bank.png
+    - packages/mf_flutter/icons/verify_bank_account.png
+
+  fonts:
+    - family: Manrope
+      fonts:
+        - asset: packages/mf_flutter/font_family/static/Manrope-Bold.ttf
+        - asset: packages/mf_flutter/font_family/static/Manrope-ExtraBold.ttf
+        - asset: packages/mf_flutter/font_family/static/Manrope-ExtraLight.ttf
+        - asset: packages/mf_flutter/font_family/static/Manrope-Light.ttf
+        - asset: packages/mf_flutter/font_family/static/Manrope-Medium.ttf
+        - asset: packages/mf_flutter/font_family/static/Manrope-Regular.ttf
+        - asset: packages/mf_flutter/font_family/static/Manrope-SemiBold.ttf
+        - asset: packages/mf_flutter/font_family/Manrope-VariableFont_wght.ttf
+
+  module:
+    androidX: true
+
+    androidPackage: com.appr.mf_flutter
+    iosBundleIdentifier: com.appr.mf_flutter
+
+assets_gen:
+  gen_package_path: false
+  code_style: "lowercase_with_underscores"
+  format_dart_code: true
